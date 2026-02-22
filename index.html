@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>カラケーをサーバーにした件</title>
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: #00ff41;
+            font-family: 'Courier New', Courier, monospace;
+            padding: 20px;
+            line-height: 1.4;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            border: 1px solid #00ff41;
+            padding: 20px;
+            box-shadow: 0 0 10px #00ff41;
+        }
+        h1 {
+            font-size: 1.2rem;
+            border-bottom: 1px dashed #00ff41;
+            padding-bottom: 10px;
+        }
+        h2 {
+            font-size: 1rem;
+            margin-top: 20px;
+            color: #ccc;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 2px solid #00ff41;
+            filter: grayscale(100%) contrast(1.2);
+            margin-top: 15px;
+        }
+        .specs {
+            font-size: 0.8rem;
+            color: #888;
+            margin-top: 5px;
+            margin-bottom: 20px;
+        }
+        .blink {
+            animation: blinker 1s linear infinite;
+        }
+        @keyframes blinker {
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>root@arrows-F03L:~# <span class="blink">_</span></p>
+        
+        <h1>HOST: arrows F-03L (1000円で買った)</h1>
+        <h2>ガラケーをサーバーにしました。I turned a Japanese flip phone into a server.</h2>
+        <div class="specs">
+            STATUS: ONLINE<br>
+            OS: Android (via Termux)<br>
+            CPU: Qualcomm Snapdragon 210 (MSM8909)<br>
+            RAM: 1GB | STORAGE: Low
+        </div>
+        <p>このわけのわからない発想を思い付いた人の写真。</p>
+        
+        <img src="image.jpg" alt="Server Administrator">
+        
+        <p style="font-size: 0.7rem; margin-top: 20px;">
+            Server Time: <script>document.write(new Date().toLocaleString());</script>
+        </p>
+    </div>
+</body>
+</html>

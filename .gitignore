@@ -1,0 +1,4 @@
+.ssh/
+*.log
+.bash_history
+.termux/

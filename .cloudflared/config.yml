@@ -1,0 +1,7 @@
+tunnel: 26033216-4a05-42e5-aa84-00410ac8c402
+credentials-file: /data/data/com.termux/files/home/.cloudflared/26033216-4a05-42e5-aa84-00410ac8c402.json
+
+ingress:
+  - hostname: garakeissh.luqmanhadi.com
+    service: ssh://localhost:8022
+  - service: http_status:404
